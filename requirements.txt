@@ -1,0 +1,31 @@
+# Core API & Validation
+fastapi==0.115.12
+uvicorn[standard]==0.34.2
+pydantic==2.11.3
+pydantic-settings==2.8.1
+python-dotenv==1.1.0
+httpx==0.28.1
+
+# LangGraph / LangChain / LLM
+langgraph==0.3.34
+langchain-core==0.3.56
+langchain-google-genai==2.1.4
+
+# Official Model Context Protocol (MCP) SDK
+mcp==1.9.1
+
+# Security & OAuth
+cryptography==44.0.2
+google-auth==2.39.0
+google-auth-oauthlib==1.2.2
+
+# Timezone database (required on Windows for zoneinfo)
+tzdata==2025.2
+
+# Standalone Demo UI
+streamlit==1.45.0
+pandas==2.2.3
+
+# Testing
+pytest==8.3.5
+pytest-asyncio==0.26.0
